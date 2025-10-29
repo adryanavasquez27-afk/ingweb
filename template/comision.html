@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Comisiones</title>
+</head>
+<body>
+  <h2>Reporte de Comisiones</h2>
+  <table border="1" cellpadding="6">
+    <tr>
+      <th>Nombre</th>
+      <th>Total Ventas</th>
+      <th>Comisión</th>
+    </tr>
+    {% for c in comision %}
+    <tr>
+      <td>{{ c.nombre }} {{ c.apellido }}</td>
+      <td>${{ '%.2f'|format(c.total) }}</td>
+      <td>${{ '%.2f'|format(c.comision) }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+
+  <p><a href="/">Volver</a></p>
+</body>
+</html>
